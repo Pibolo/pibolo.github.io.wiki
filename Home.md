@@ -1,9 +1,9 @@
-## Install in local for dev - complete 
-
 ### Prerequisites
 
 - git
 - docker
+
+## Install in local for dev - complete 
 
 ```bash
 git clone https://github.com/Pibolo/pibolo.github.io.git pibolo_cv
