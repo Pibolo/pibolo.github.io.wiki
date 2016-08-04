@@ -1,4 +1,4 @@
-## Install in local for dev complete 
+## Install in local for dev - complete 
 
 ### Prerequisites
 
